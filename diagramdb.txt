@@ -1,0 +1,101 @@
+Table empresas {
+  id_empresa int [pk, increment]
+  nombre text
+  foto_url text
+  email_contacto text [unique]
+  direccion text
+  telefono text
+  password_admin text
+  salario_basico_standard real
+  valor_hora_standard real
+  valor_hora_extra_standard real
+  status text [not null, default: 'active']
+  fecha_registro datetime
+}
+
+Table usuarios {
+  id_usuario int [pk, increment]
+  id_empresa int [not null, ref: > empresas.id_empresa]
+  cedula text [unique]
+  nombre text [not null]
+  foto_url text
+  email text [unique, not null]
+  telefono text
+  password text [not null]
+  sede text
+  fecha_inicio_contrato date
+  fecha_fin_contrato date
+  hora_entrada time
+  hora_salida time
+  salario_basico real
+  valor_hora_extra real
+  fecha_registro datetime
+  rol text [not null, default: 'trabajador']
+  status text [not null, default: 'Active']
+}
+
+Table registros_ingreso {
+  id_registro int [pk, increment]
+  id_usuario int [not null, ref: > usuarios.id_usuario]
+  tipo text [not null]
+  observaciones text
+  ubicacion_url text
+  fecha date [not null]
+  hora time [not null]
+  timestamp datetime [not null]
+  token_sesion text
+  fecha_registro datetime 
+}
+
+Table horarios {
+  id_horario int [pk, increment]
+  id_usuario int [not null, ref: > usuarios.id_usuario]
+  dia_semana int [not null]
+  hora_entrada time
+  hora_salida time
+  tolerancia_minutos int
+  fecha_registro datetime
+}
+
+Table incapacidades {
+  id_incapacidad int [pk, increment]
+  id_usuario int [not null, ref: > usuarios.id_usuario]
+  fecha_inicio date [not null]
+  fecha_fin date
+  descripcion text
+  url_pdf text
+  status text [default: 'activa']
+  fecha_registro datetime 
+}
+
+Table historico_actividades {
+  id_historico int [pk, increment]
+  id_usuario int [not null, ref: > usuarios.id_usuario]
+  id_empresa int [not null, ref: > empresas.id_empresa]
+  accion text [not null]
+  detalles text
+  ip_address text
+  fecha_hora datetime 
+}
+
+Table pagos {
+  id_pago int [pk, increment]
+  id_empresa int [not null, ref: > empresas.id_empresa]
+  fecha_pago date [not null]
+  imagen_comprobante text
+  descripcion text
+  meses_cubiertos text
+  valor_total real
+  status text
+  fecha_registro datetime 
+}
+
+Table licencias {
+  id_licencia int [pk, increment]
+  id_empresa int [not null, ref: > empresas.id_empresa]
+  codigo_licencia text [unique, not null]
+  fecha_inicio date [not null]
+  fecha_fin date [not null]
+  status text [default: 'active']
+  fecha_registro datetime 
+}

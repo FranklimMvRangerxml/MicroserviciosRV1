@@ -1,0 +1,29 @@
+#api Horarios
+GET 0> http://localhost:3002/vadx
+
+
+//Creacion de datos
+POST => http://localhost:3002/adx
+
+{
+  "cedula": "1107050440",
+  "horaEntrada": "8:00am",
+  "horaSalida": "3:00pm",
+  "fechaInicio": "20/11/2025",
+  "fechaFin": "25/11/2025",
+  "turno": "A1"
+}
+
+//PUT edicion de datos
+RouterS1.put("/padx", editarHorario);
+datos que se deben enviar
+{
+  "adm":"qwertyuiop",
+  "id": 1,
+  "cedula": "1107050440",
+  "horaEntrada": "8:00am",
+  "horaSalida": "3:00pm",
+  "fechaInicio": "20/11/2025",
+  "fechaFin": "25/11/2025",
+  "turno": "A1"
+}

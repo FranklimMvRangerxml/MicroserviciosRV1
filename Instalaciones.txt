@@ -1,0 +1,140 @@
+npm install piscina
+npm install poolifier
+
+Envio del archivo
+https://rangerxml.com/anonimous/perfil/xtz.php
+#######################################################
+LINK DE MOSTRAR MAPA
+######################################
+WAZE
+https://www.waze.com/ul?ll=3.448889640934114,-76.53389954287721&navigate=yes
+https://www.google.com/maps?q=3.4716211976096383,-76.50153423826197
+
+Muestra de ruta COMO LLEGAR
+https://www.google.com/maps?saddr=3.4716211976096383,-76.50153423826197&daddr=3.4649061,-76.5004859
+
+
+Ejempl: 2
+https://www.google.com/maps/dir/3.4716211976096383,-76.50153423826197/3.465457,-76.513747
+
+Para utilizar
+https://www.google.com/maps/dir/Ubicacion Actual/ ubiccion destino
+
+FFCX+J9W Cali, Valle del Cauca
+##################### AGREGAR ########################
+LINK :http://localhost:3002/add
+######################################################
+RESPUESTA.
+{
+    "message": "Usuario agregado exitosamente al array",
+    "success": true,
+    "usuarioAgregado": {
+        "foto2": "https://rangerxml.com/anonimous/perfil/FOTO__1__1762963529_comprimido.png",
+        "cedula": "1107050440",
+        "nombre": "prueba",
+        "email2": "prueba@gmail.com",
+        "phone": "3022130374",
+        "password": "Millonario2090**",
+        "fechaInicioContrato": "",
+        "fechaFinContrato": "",
+        "horaEntrada": "",
+        "horaSalida": "",
+        "sede": "sur",
+        "SalarioBasico": "",
+        "HoraExtra": "",
+        "fecha": "12/11/2025",
+        "rol": "trabajador",
+        "statud": "Active"
+    },
+    "pegasoid": 1,
+    "totalUsuarios": 3,
+    "dbResult": {
+        "success": true,
+        "message": "Usuarios actualizados exitosamente",
+        "affectedRows": 1
+    },
+    "imagenProcesada": true,
+    "datacryp": "L1AC8oE5tUxUgIZbaFK9dhVxsk1BJncLR2baEfk942NdQdfBXgG1WYKcPczezXKJlqcKwgz1zvH3nnCTPcO7kfeUkcsIX+E9h+se3f58fev+tiILjM+RUcRYqO5bR62q"
+}##########################################################
+
+ruta de login
+######################################################
+POST
+http://localhost:3002/LogoOpen
+
+DATOS SEND:
+{
+   "email":"1107050440f@gmail.com",
+   "password":"Millonario2090**"
+}
+{
+    "success": true,
+    "message": "Login exitoso",
+    "usuario": {
+        "nombre": "Franklim valverde",
+        "email": "1107050440f@gmail.com",
+        "rol": "administrador",
+        "sede": "Sur",
+        "statud": "Active",
+        "foto": "fotousuario.png"
+    },
+    "rangerInfo": {
+        "pegasoid": 1,
+        "licencia": "ewqwertuypotpdkjkajlkamnamhjkkas",
+        "status": "active"
+    }
+}
+
+
+
+info
+:
+"{\"foto1\":\"https://cdn.pixabay.com/photo/2023/02/18/11/00/icon-7797704_640.png\",\r\n        \"nombre\":\"Rangerxml\",\r\n        \"email1\":\"f5extuniversal@gmail.com\",\r\n        \"direccion\":\"cra4#62-39\",\r\n        \"phone\":\"3022130374\",\r\n        \"password\":\"Millonario2090**\",\r\n        \"SalarioBasico\":\"1800000\",\r\n        \"ValHora\":\"50000\",\r\n        \"horaExtra\":\"25000\",\r\n        }"
+usuariosA
+:
+"[{\"foto2\":\"https://rangerxml.com/anonimous/perfil/FOTO__1__1762963529_comprimido.png\",\"cedula\":\"1107050440\",\"nombre\":\"prueba\",\"email2\":\"prueba@gmail.com\",\"phone\":\"3022130374\",\"password\":\"Millonario2090**\",\"fechaInicioContrato\":\"\",\"fechaFinContrato\":\"\",\"horaEntrada\":\"\",\"horaSalida\":\"\",\"sede\":\"sur\",\"SalarioBasico\":\"\",\"HoraExtra\":\"\",\"fecha\":\"12/11/2025\",\"rol\":\"trabajador\",\"statud\":\"Active\"}]"
+ingreso
+:
+"[{\"cedula\":\"1107050440\",\"tipo\":\"Entrada a Trabajo\",\"observaciones\":\"\",\"ubicacion\":\"https://www.waze.com/ul?ll=3.448954457529559,-76.5340976603951&navigate=yes\",\"timestamp\":{\"fecha\":\"2025-11-18\",\"hora\":\"16:54:06\",\"timestamp\":\"2025-11-18T21:54:06.064Z\",\"formatoLegible\":\"18/11/2025, 16:54:06\"},\"dni\":\"1107050440\",\"mrxx\":\"qwertyuiop\",\"fechaRegistro\":\"2025-11-18T21:54:06.186Z\"},{\"cedula\":\"1107050440\",\"tipo\":\"Salida a Descanso\",\"observaciones\":\"desayuno\",\"ubicacion\":\"https://www.waze.com/ul?ll=3.448954457529559,-76.5340976603951&navigate=yes\",\"timestamp\":{\"fecha\":\"2025-11-18\",\"hora\":\"16:55:35\",\"timestamp\":\"2025-11-18T21:55:35.295Z\",\"formatoLegible\":\"18/11/2025, 16:55:35\"},\"dni\":\"1107050440\",\"mrxx\":\"qwertyuiop\",\"fechaRegistro\":\"2025-11-18T21:55:35.739Z\"},{\"cedula\":\"1107050440\",\"tipo\":\"Entrada de  Descanso\",\"observaciones\":\"\",\"ubicacion\":\"https://www.waze.com/ul?ll=3.448954457529559,-76.5340976603951&navigate=yes\",\"timestamp\":{\"fecha\":\"2025-11-18\",\"hora\":\"17:00:17\",\"timestamp\":\"2025-11-18T22:00:17.902Z\",\"formatoLegible\":\"18/11/2025, 17:00:17\"},\"dni\":\"1107050440\",\"mrxx\":\"qwertyuiop\",\"fechaRegistro\":\"2025-11-18T22:00:18.017Z\"},{\"cedula\":\"1107050440\",\"tipo\":\"Salida de Trabajo\",\"observaciones\":\"\",\"ubicacion\":\"https://www.waze.com/ul?ll=3.448954457529559,-76.5340976603951&navigate=yes\",\"timestamp\":{\"fecha\":\"2025-11-18\",\"hora\":\"17:03:42\",\"timestamp\":\"2025-11-18T22:03:42.935Z\",\"formatoLegible\":\"18/11/2025, 17:03:42\"},\"dni\":\"1107050440\",\"mrxx\":\"qwertyuiop\",\"fechaRegistro\":\"2025-11-18T22:03:43.398Z\"},{\"cedula\":\"1107050440\",\"tipo\":\"Entrada a Trabajo\",\"observaciones\":\"\",\"ubicacion\":\"https://www.waze.com/ul?ll=3.47165350383551,-76.50139008256245&navigate=yes\",\"timestamp\":{\"fecha\":\"2025-11-19\",\"hora\":\"08:53:29\",\"timestamp\":\"2025-11-19T13:53:29.211Z\",\"formatoLegible\":\"19/11/2025, 8:53:29\"},\"dni\":\"1107050440\",\"mrxx\":\"qwertyuiop\",\"fechaRegistro\":\"2025-11-19T13:53:29.352Z\"},{\"cedula\":\"1107050440\",\"tipo\":\"Entrada de Almuerzo\",\"observaciones\":\"\",\"ubicacion\":\"https://www.waze.com/ul?ll=3.471696523711448,-76.50144106968757&navigate=yes\",\"timestamp\":{\"fecha\":\"2025-11-19\",\"hora\":\"14:12:00\",\"timestamp\":\"2025-11-19T19:12:00.765Z\",\"formatoLegible\":\"19/11/2025, 14:12:00\"},\"dni\":\"1107050440\",\"mrxx\":\"qwertyuiop\",\"fechaRegistro\":\"2025-11-19T19:12:01.274Z\"},{\"cedula\":\"1107050440\",\"tipo\":\"Entrada a Trabajo\",\"observaciones\":\"\",\"ubicacion\":\"https://www.waze.com/ul?ll=3.4716685707117305,-76.50150014126609&navigate=yes\",\"timestamp\":{\"fecha\":\"2025-11-20\",\"hora\":\"12:20:34\",\"timestamp\":\"2025-11-20T17:20:34.148Z\",\"formatoLegible\":\"20/11/2025, 12:20:34\"},\"dni\":\"1107050440\",\"mrxx\":\"qwertyuiop\",\"fechaRegistro\":\"2025-11-20T17:20:34.316Z\"},{\"cedula\":\"1107050440\",\"tipo\":\"Salida a Descanso\",\"observaciones\":\"\",\"ubicacion\":\"https://www.waze.com/ul?ll=3.47164932221433,-76.50143010477953&navigate=yes\",\"timestamp\":{\"fecha\":\"2025-11-20\",\"hora\":\"15:32:15\",\"timestamp\":\"2025-11-20T20:32:15.140Z\",\"formatoLegible\":\"20/11/2025, 15:32:15\"},\"dni\":\"1107050440\",\"mrxx\":\"qwertyuiop\",\"fechaRegistro\":\"2025-11-20T20:32:15.459Z\"},{\"cedula\":\"1107050440\",\"tipo\":\"Entrada a Trabajo\",\"observaciones\":\"\",\"ubicacion\":\"https://www.waze.com/ul?ll=3.4717410725408415,-76.50141478211053&navigate=yes\",\"timestamp\":{\"fecha\":\"2025-11-22\",\"hora\":\"10:08:03\",\"timestamp\":\"2025-11-22T15:08:03.774Z\",\"formatoLegible\":\"22/11/2025, 10:08:03\"},\"dni\":\"1107050440\",\"mrxx\":\"qwertyuiop\",\"fechaRegistro\":\"2025-11-22T15:08:04.088Z\"}]"
+horarios
+:
+"[]"
+incapacidades
+:
+"[]"
+historico
+:
+:
+"[]"
+pagos
+:
+"[]"
+licencia
+:
+"ewqwertuypotpdkjkajlkamnamhjkkas"
+fechaInicioLicencia
+:
+"2025-11-06T05:00:00.000Z"
+fechaFinLicencia
+:
+"2025-12-31T05:00:00.000Z"
+status
+:
+"active"
+
+Creame una estructura de db relacional :
+info = empresa se debe agregar (status= active o inactive)
+usuariosA= usuarios de empresa
+ingreso= ingreso de trabajadores de la empresa
+horarios= horario de trabajadores
+incapacidades=  descripcion y carga pdf incapacidad
+historico= muestra todo lo realizado por el usuario si pertenece a una empresa especifica
+pagos: pagos que realza empresa campo (fecha de pago text(), imagen text(),descripcion (),meses que pago text())
+licencia:licencias sera text que pueda almacenar hasta 50 caracteres  y agrega estos campos fechaInicioLicencia
+:
+"2025-11-06T05:00:00.000Z"
+fechaFinLicencia
+:
+"2025-12-31T05:00:00.000Z".
+
+
